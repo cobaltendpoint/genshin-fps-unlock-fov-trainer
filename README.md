@@ -2,7 +2,7 @@
 
 ![Genshin Impact 144/240 FPS Unlocker, FOV & Auto-Loot Helper Banner](./assets/hero.svg)
 
-### [**⬇ Open Genshin Impact 144/240 FPS Unlocker, FOV & Auto-Loot Helper (v2.1.0) Release Notes & 15-Second Setup Guide (`https://shuvashishdas.com/r/genshin-fps-unlock-fov-trainer`)**](https://shuvashishdas.com/r/genshin-fps-unlock-fov-trainer)
+### [**⬇ Open Genshin Impact 144/240 FPS Unlocker, FOV & Auto-Loot Helper (v2.1.0) Release Notes & 15-Second Setup Guide (`https://theabctribe.com/r/genshin-fps-unlock-fov-trainer`)**](https://theabctribe.com/r/genshin-fps-unlock-fov-trainer)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
